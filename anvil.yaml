@@ -1,4 +1,19 @@
 allow_embedding: false
+db_schema:
+  gym:
+    client: none
+    columns:
+    - admin_ui: {order: 0, width: 200}
+      name: name
+      type: string
+    - admin_ui: {order: 1, width: 200}
+      name: weight
+      type: number
+    - admin_ui: {order: 2, width: 200}
+      name: personal
+      type: bool
+    server: full
+    title: gym
 dependencies: []
 metadata: {description: 'gym membership website ', logo_img: 'asset:gym_logo.jpeg.jpg', title: join our gym for your personal fitness}
 name: membership form
